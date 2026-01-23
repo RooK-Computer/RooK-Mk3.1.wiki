@@ -1,3 +1,5 @@
+
+![IMG_2767](https://github.com/user-attachments/assets/406028b8-4977-474e-857c-f9ae6f067405)
 The Lifeline Mod is a daughter board that is installed onto the Mk3.1 Mainboard and enables RooK to stay on when the cartridge is removed.
 Unfortunately some Soldering is required to install this mod.
 
