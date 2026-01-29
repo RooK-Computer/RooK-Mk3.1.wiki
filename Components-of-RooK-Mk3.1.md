@@ -9,7 +9,6 @@ Here is a list of "important" Components that are on the Mk3.1 Board:
 * 1 [PCI Express Slot for Cartridges](https://www.mouser.de/ProductDetail/TE-Connectivity/1871058-1?qs=%252BoxYCnKeKt%252BrW4wNNMzC1A%3D%3D&_gl=1*1cmienx*_ga*MTk1NDQ0NzE0NS4xNzQzMDcxOTg1*_ga_15W4STQT4T*MTc0MzA3MTk4NC4xLjEuMTc0MzA3MjM1MS41NC4wLjA.)
 * 1 [MOSFET as a power switch](https://www.mouser.de/ProductDetail/Infineon-Technologies/IRLZ34NSTRLPBF?qs=9%252BKlkBgLFf3%2F7oYCM5eA2g%3D%3D&_gl=1*u9u2qq*_ga*MTk1NDQ0NzE0NS4xNzQzMDcxOTg1*_ga_15W4STQT4T*MTc0MzA3MTk4NC4xLjEuMTc0MzA3MjQzNS41Ni4wLjA.)
 * 1 [4-Port USB 2.0 Hub IC](https://www.mouser.de/ProductDetail/Microchip-Technology/USB2514B-M2?qs=uus7iwvxYD9zlzrAre8ynw%3D%3D&_gl=1*1uk14mz*_ga*MTk1NDQ0NzE0NS4xNzQzMDcxOTg1*_ga_15W4STQT4T*MTc0MzA3MTk4NC4xLjEuMTc0MzA3MjQ2NS4yNi4wLjA.)
-* 1 [SD Card Slot as Fallback](https://www.mouser.de/ProductDetail/Molex/503398-1892?qs=b0v8CoHHvSMxV%252BW12iKaSg%3D%3D)
 
 Not listed:
 
