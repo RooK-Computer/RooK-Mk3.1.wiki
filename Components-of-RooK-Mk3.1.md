@@ -1,6 +1,6 @@
 Here is a list of "important" Components that are on the Mk3.1 Board:
 
-* 3 [USB A Sockets](https://www.molex.com/en-us/products/part-detail/676432911)
+* 4 [USB A Sockets](https://www.molex.com/en-us/products/part-detail/676432911)
 * 1 [Audio Jack](https://www.mouser.de/ProductDetail/Same-Sky/SJ3-35083B-TR?qs=IKkN%2F947nfDjNSxAQdYIVA%3D%3D&_gl=1*1fbajb6*_ga*NDEwMTA1MjIyLjE3NDMwNzE4NTY.*_ga_15W4STQT4T*MTc0MzA3MTg1Ni4xLjEuMTc0MzA3MTg3NS40MS4wLjA.)
 * 1 [Power DC Barrel Jack](https://www.mouser.de/ProductDetail/Same-Sky/PJ-114AH-SMT-TR?qs=sGAEpiMZZMv1TUPJeFpwboKMEJiQuuxPEwJGkaWjiH8XQf55x3KJ9w%3D%3D&_gl=1*w50qlp*_ga*MTk1NDQ0NzE0NS4xNzQzMDcxOTg1*_ga_15W4STQT4T*MTc0MzA3MTk4NC4xLjEuMTc0MzA3MTk5My41MS4wLjA.)
 * 1 [24 MHz Quartz](https://www.mouser.de/ProductDetail/Wurth-Elektronik/830108208209?qs=hWgE7mdIu5Qfk68EXTEoAw%3D%3D&_gl=1*16w9js2*_ga*MTk1NDQ0NzE0NS4xNzQzMDcxOTg1*_ga_15W4STQT4T*MTc0MzA3MTk4NC4xLjEuMTc0MzA3MjAzNy43LjAuMA..)
